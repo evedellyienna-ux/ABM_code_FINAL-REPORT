@@ -8,6 +8,9 @@ Group members:
 
 # Litter Swarm ABM
 Live animation: python litter_swarm.py
+
 Verification checks: python verify.py
+
 Signalling ON vs OFF experiment: python experiment.py
+
 Requires: numpy, matplotlib, scipy 
